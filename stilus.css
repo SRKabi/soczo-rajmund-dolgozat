@@ -60,10 +60,6 @@ a{
 
 @media screen and (max-width: 600px) {
 
-    body{
-        font-size: calc(10px+2vw);
-    }
-
     main{
         max-width: max-content;
         grid-template-areas: 
