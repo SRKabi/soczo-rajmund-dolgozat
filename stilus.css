@@ -1,8 +1,48 @@
 *{
     box-sizing: border-box;
+}
+
+body{
     font-family: sans-serif;
+    font-size: 12px;
+    color: black;
+    text-align: justify;
+    padding: 0px;
+    margin: 0px;
 }
 
 main{
+    max-width: 1200px;
+    margin: auto;
+    background-color: beige;
+    display: grid;
+    grid-template-areas: 
+    "h h h"
+    "n ar as"
+    "f f f";
+}
 
+header{
+    grid-area: h;
+}
+
+nav{
+    grid-area: n;
+}
+
+article{
+    grid-area: ar;
+    padding: 15px;
+}
+
+aside{
+    grid-area: as;
+}
+
+footer{
+    grid-area: f;
+}
+
+h2{
+    border
 }
