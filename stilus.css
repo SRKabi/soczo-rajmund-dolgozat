@@ -37,6 +37,7 @@ article{
 
 aside{
     grid-area: as;
+    text-align: left;
 }
 
 footer{
@@ -44,5 +45,36 @@ footer{
 }
 
 h2{
-    border
+    border-bottom: 1px solid gray;
+}
+
+h3{
+    
+}
+
+nav a{
+    
+}
+
+a{
+    text-decoration: none;
+    font-weight: bold;
+    color: purple;
+}
+
+@media screen and (max-width: 600px) {
+
+    body{
+        font-size: calc(10px+2vw);
+    }
+
+    main{
+        max-width: max-content;
+        grid-template-areas: 
+        "h"
+        "n"
+        "ar"
+        "as"
+        "f";
+    }
 }
